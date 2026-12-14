@@ -3,9 +3,9 @@ Contributors: wpspacenerd
 Donate link: https://www.spacenerd.space/
 Tags: gutenberg, responsive, visibility, columns, mobile
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -92,6 +92,10 @@ Yes. The plugin supports both classic themes and block themes with Full Site Edi
 
 == Changelog ==
 
+= 2.0.1 =
+* Tested with WordPress 7.2.
+* Fix: on the Responsive Column Order tabs, the dot marking a device with a custom order now sits next to its icon.
+
 = 2.0.0 =
 * New: Responsive Column Order panel for the core Columns block — different column order for Mobile, Tablet and Desktop.
 * New: reorder by drag and drop or with arrow buttons; Reverse and Reset per device.
@@ -118,6 +122,9 @@ Yes. The plugin supports both classic themes and block themes with Full Site Edi
 * Visual editor indicators for hidden blocks.
 
 == Upgrade Notice ==
+
+= 2.0.1 =
+Tested with WordPress 7.2, plus a small fix to the column order tabs.
 
 = 2.0.0 =
 Major update: per-device column order for the Columns block, redesigned settings page. Existing visibility settings keep working. Requires WordPress 6.2+.

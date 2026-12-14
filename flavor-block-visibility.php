@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Flavor Block Visibility
  * Description: Hide any block on Mobile, Tablet or Desktop, and set a different Columns order per device. Lightweight, CSS-first, native editor UI.
- * Version: 2.0.0
+ * Version: 2.0.1
  * Author: Vlad Zelinskyi
  * Author URI: https://www.spacenerd.space/
  * License: GPL-2.0-or-later
@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'FLBVIS_VERSION', '2.0.0' );
+define( 'FLBVIS_VERSION', '2.0.1' );
 define( 'FLBVIS_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 
 // ============================================

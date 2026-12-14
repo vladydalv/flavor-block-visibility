@@ -47,8 +47,9 @@
 .flbvis-co__tab.has-changes::after {
     content: "";
     position: absolute;
-    top: 8px;
-    right: calc(50% - 18px);
+    top: 9px;
+    left: 50%;
+    margin-left: 10px;
     width: 6px;
     height: 6px;
     border-radius: 50%;
